@@ -19,3 +19,7 @@ This price includes:
 Last up in price is the [[Category-01/Hyundai|Hyundai Veloster N]]
 
 [![2018 ford focus rs](https://hips.hearstapps.com/hmg-prod/images/2016-ford-focus-rs-101-1557785824.jpg?crop=0.748xw:0.688xh;0.128xw,0.207xh&resize=1200:* "2018 Ford Focus RS")](https://www.caranddriver.com/photos/g15242240/ford-focus-rs-with-michelin-pilot-sport-cup-2-tires-instrumented-test-gallery/)
+
+A look at hot hatches together ![[hothatch.png]]
+
+For a history of hot hatches you can visit ![[Hot_hatch.pdf]]
