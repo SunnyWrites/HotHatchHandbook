@@ -34,5 +34,5 @@ Relationships between resources are primarily through hyperlinks and related ref
 
 ### Effectiveness 
 
-Overall I believe the hierarchal organizing system is effective for this site and the intended audience because it provides a simple way to browse vehicles based on general classifications. Someone interested in a compact hatchback can focus on that category, while someone interested in performance vehicles can explore that section. The downside to this system  relates to the need to compare specific areas as there are no filters to compare things like horsepower, price range, or fuel efficiency.
+Overall I believe the ==hierarchal organizing system is effective== for this site and the intended audience because it provides a simple way to browse vehicles based on general classifications. Someone interested in a compact hatchback can focus on that category, while someone interested in performance vehicles can explore that section. The downside to this system  relates to the need to compare specific areas as there are no filters to compare things like horsepower, price range, or fuel efficiency.
 
