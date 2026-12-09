@@ -1,5 +1,6 @@
-## Golf R
-### $50,000
+# Volkswagen Golf R
+## $50,000 
+### The Highest Price 
 
 The VW Golf R comes in as our priciest option at an average of $50,000. 
 

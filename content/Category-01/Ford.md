@@ -1,6 +1,7 @@
-## Focus RS
+# Ford Focus RS
+## $27,000
 
-### $27,000
+### Second Lowest Price 
 
 No longer in production, The Focus RS comes in on the lower end of the price scale. This hot hatch was in production between 2016–2018 in the U.S. and has become a rare, collectors item in the hatch world. Like the GR Corolla, the 2028 model was a limited run production of only 1,000 units. 
 

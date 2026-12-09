@@ -1,5 +1,6 @@
-## Veloster N
-### $20,000
+# Hyundai Veloster N
+## $20,000
+### The Lowest Price 
 
 Coming in at lowest price in our hot hatch list is the Hyundai Veloster N. This one is also no longer in production and sold units between 2019 to 2022. 
 

@@ -1,5 +1,6 @@
-## Civic Type R
-### $45,000
+# Honda Civic Type R
+## $45,000 
+### Second Highest Price 
 
 The Civic Type R is another hot hatch the remains in production. It comes in at the second highest in price on our list. 
 
