@@ -7,7 +7,7 @@ This page will dive into the price of each hot hatch and act as a comparison gui
 ### Related Categories
 
 #### The Lineup:
-- [[category-01/Ford|Ford]]
+- [[content/category-01/Ford|Ford]]
 - [[category-01/Honda|Honda]]
 - [[category-01/Hyundai|Hyundai]]
 - [[category-01/Toyota|Toyota]]
