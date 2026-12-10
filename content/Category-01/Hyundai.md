@@ -16,6 +16,6 @@ This price includes:
 - 18-inch or 19-inch alloy wheels
 - 8-speaker Infinity® Premium Audio system featuring an external amplifier and a dedicated subwoofer
 
-To compare our lowest price to our highest price, you can jump back to the [[Volkswagen|Volkswagen Golf R]]
+To compare our lowest price to our highest price, you can jump back to the [[content/Category-01/Volkswagen|Volkswagen Golf R]]
   
 ![2022 Veloster N](https://di-uploads-pod42.dealerinspire.com/edwardshyundai/uploads/2024/06/2022-veloster-n.png)
