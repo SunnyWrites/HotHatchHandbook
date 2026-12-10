@@ -3,11 +3,11 @@ title: Hot Hatch Handbook
 ---
 ## Main Categories
 
-**- [[category-01/index|Price]]**
-**- [[category-02/index|Performance]]**
-**- [[category-03/index|Drivetrain]]**
-**- [[category-04/index|Technology]]**
-**- [[category-05/index|Cargo-Space]]**
+**- [[Category-01/index|Price]]**
+**- [[Category-02/index|Performance]]**
+**- [[Category-03/index|Drivetrain]]**
+**- [[Category-04/index|Technology]]**
+**- [[Category-05/index|Cargo-Space]]**
 
 
 

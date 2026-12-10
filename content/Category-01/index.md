@@ -7,10 +7,10 @@ This page will dive into the price of each hot hatch and act as a comparison gui
 ### Related Categories
 
 #### The Lineup:
-- [[content/category-01/Ford|Ford]]
-- [[category-01/Honda|Honda]]
-- [[category-01/Hyundai|Hyundai]]
-- [[category-01/Toyota|Toyota]]
-- [[category-01/Volkswagen|Volkswagen]]
+- [[Category-01/Ford|Ford]]
+- [[Category-01/Honda|Honda]]
+- [[Category-01/Hyundai|Hyundai]]
+- [[Category-01/Toyota|Toyota]]
+- [[Category-01/Volkswagen|Volkswagen]]
 
 #### Back to [[Content/index|Main Categories]]
