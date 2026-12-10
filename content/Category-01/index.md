@@ -7,11 +7,11 @@ This page will dive into the price of each hot hatch and act as a comparison gui
 Price is heavily tied to [[Category-01/index|Performance]]
 
 #### The Lineup:
-- [[Category-01/Ford|Ford]]
-- [[Category-01/Honda|Honda]]
-- [[Category-01/Hyundai|Hyundai]]
-- [[Category-01/Toyota|Toyota]]
-- [[Category-01/Volkswagen|Volkswagen]]
+- [[Category-01/Ford|Ford Focus RS]]
+- [[Category-01/Honda|Honda Civic Type R]]
+- [[Category-01/Hyundai|Hyundai Veloster N]]
+- [[Category-01/Toyota|Toyota GR Corolla]]
+- [[Category-01/Volkswagen|Volkswagen Golf R]]
 
 #### Back to [[content/index|Main Categories]]
 

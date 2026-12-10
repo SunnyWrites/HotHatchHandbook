@@ -8,10 +8,10 @@ This page will compare technology and extra features of each hothatch.
 Technology is also heavily tied to [[Category-01/index|Price]]
 
 #### The Lineup:
-- [[Category-04/Ford|Ford]]
-- [[Category-04/Honda|Honda]]
-- [[Category-04/Hyundai|Hyundai]]
-- [[Category-04/Toyota|Toyota]]
-- [[Category-04/Volkswagen|Volkswagen]]
+- [[Category-04/Ford|Ford Focus RS]]
+- [[Category-04/Honda|Honda Civic Type R]]
+- [[Category-04/Hyundai|Hyundai Veloster N]]
+- [[Category-04/Toyota|Toyota GR Corolla]]
+- [[Category-04/Volkswagen|Volkswagen Golf R]]
 
 #### Back to [[content/index|Main Categories]]
