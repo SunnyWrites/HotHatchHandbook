@@ -1,4 +1,6 @@
 # Volkswagen Golf R
+## The Daily Driver 
+### and the one with the largest display
 
 R-Performance 4MOTION all-wheel drive
 

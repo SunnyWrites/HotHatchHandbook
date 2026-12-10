@@ -1,6 +1,9 @@
 # Hyundai Veloster N 
+## 0–60: 5.2 seconds 
+### The Slowest 
 
-0–60 mph in around 5.2 seconds **SLOWEST**
+250 horsepower
+
 
 Top speed: 155 mph
 

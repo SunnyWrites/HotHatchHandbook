@@ -1,4 +1,6 @@
 # Ford Focus RS
+## A Collector's Item 
+### and the one with Drift Mode
 
 Includes keyless entry and push-button start (Intelligent Access) plus rear parking sensors/camera depending on trim and market.
 

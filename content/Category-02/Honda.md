@@ -1,4 +1,6 @@
 # Honda Civic Type R
+## 0–60: 4.9 seconds
+### Middle of the pack 
 
 315 horsepower
 
@@ -6,4 +8,4 @@
 
 Top Speed: 169 to 171 mph
 
-0–60 mph in around 4.9 seconds
+0–60: 4.9 seconds

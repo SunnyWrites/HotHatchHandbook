@@ -1,4 +1,6 @@
 # Honda Civic Type R
+## All Things Red 
+### and the one with shift lights 
 
 Honda LogR Datalogger: Tracks real-time vehicle performance, G-forces, temperatures, and lap times with a built-in stopwatch, plus options to share video and data
 
