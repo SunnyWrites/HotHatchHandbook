@@ -2,7 +2,7 @@
 title: Technology
 ---
 ---
-This page will compare technology and extra features of each hothatch. 
+This page will compare technology and extra features of each hot hatch. Plus, I'll point out my favorite aspect of each car. 
 ---
 ### Related Categories
 Technology is also heavily tied to [[Category-01/index|Price]]
