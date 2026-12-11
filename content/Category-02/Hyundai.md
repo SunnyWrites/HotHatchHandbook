@@ -8,5 +8,5 @@ I'm not all that surprised at the Hyundai comes in at our slowest for 0-60 time.
 >260 lb-ft of torque
 
 
-This puts the Veloster at a **top speed of 155 mph**. Maybe we'll find more interesting stuff in the [[content/Category-04/Hyundai|Technology]]?
+This puts the Veloster at a **top speed of 155 mph**. Maybe we'll find more interesting stuff in the [[Category-04/Hyundai|Technology]]?
 
